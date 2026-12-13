@@ -34,10 +34,8 @@ jobs:
       - name: Prepare Site Payload
         run: |
           mkdir _site
-          cp index.html education.html projects.html _site/
+          cp index.html education.html projects.html career.html _site/
           cp -r css _site/
-          
-          # Creates _site/docs/html so your docs/html/index.html links work perfectly
           mkdir -p _site/docs/html
           cp -r docs/html/* _site/docs/html/
 
